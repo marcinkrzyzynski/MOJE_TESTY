@@ -11,7 +11,7 @@ Movies:
 
 First name: Sylvester
 Last name: Stallone
-Year of birth:
+Year of birth: 1934
 Movies:
 	- Rocky
 	- First Blood (Rambo)
