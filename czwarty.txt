@@ -1,10 +1,15 @@
 oto moj czwarty pliczek ktory chce zakommitowac
+<<<<<<< HEAD
 i dopiszemy sobie cos 
 feature/dodanei_aktora_imienia
 feature/dodanei_aktora_imienia
 
 
 
+=======
+teraz sobie cos dodam 
+po zabawach zew skaznikami
+>>>>>>> e2281e0
 First name: Arnold
 Last name: Shwarzenegger
 Year of birth:
@@ -15,7 +20,11 @@ Movies:
 
 First name: Sylvester
 Last name: Stallone
+<<<<<<< HEAD
 Year of birth:
+=======
+Year of birth: 1934
+>>>>>>> e2281e0
 Movies:
 	- Rocky
 	- First Blood (Rambo)
